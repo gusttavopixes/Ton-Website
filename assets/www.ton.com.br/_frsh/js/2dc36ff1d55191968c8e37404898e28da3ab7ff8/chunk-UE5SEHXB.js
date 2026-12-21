@@ -1,0 +1,1 @@
+import{b as t}from"./chunk-P3VLTKOY.js";var o={staging:"https://www.sdx.ton.com.br",production:"https://www.ton.com.br",preprd:"https://www.pre-prd.ton.com.br"};function p(n){if(!t)return n;let r=globalThis.__ENV__;return r?o[r]+n:n}export{p as a};

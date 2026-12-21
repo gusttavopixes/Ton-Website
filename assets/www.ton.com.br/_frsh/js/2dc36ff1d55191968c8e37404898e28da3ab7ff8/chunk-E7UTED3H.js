@@ -1,0 +1,1 @@
+import{a as e}from"./chunk-4DEJTNUN.js";import{e as n}from"./chunk-VDWQQ5QB.js";import{a as t}from"./chunk-EPCRLBXB.js";function s({callToActionType:o,otherProps:u}){if(!o)return null;let{buttonType:c="default",...r}=o;switch(c){case"default":return t(n,{...r,className:"cursor-pointer",...u});case"checkout":return t(e,{...r});default:return null}}export{s as a};

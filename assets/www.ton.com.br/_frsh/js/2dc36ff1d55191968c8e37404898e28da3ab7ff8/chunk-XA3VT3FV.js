@@ -1,0 +1,1 @@
+import{a as n}from"./chunk-EPCRLBXB.js";function t({children:e}){return n("span",{class:"bg-brand-subtle text-brand text-xs font-bold px-2 py-1 rounded leading-[1.3] whitespace-nowrap",children:e})}export{t as a};

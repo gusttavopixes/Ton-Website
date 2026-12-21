@@ -1,0 +1,1 @@
+import{b as t}from"./chunk-P3VLTKOY.js";function r(){if(!t)return;if(!document.querySelector('body section[data-manifest-key="offers/sections/OffersContextSetup.tsx"]'))throw new Error("Add OffersContextSetup to page sections or global sections")}export{r as a};

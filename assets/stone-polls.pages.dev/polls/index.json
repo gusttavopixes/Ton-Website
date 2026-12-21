@@ -1,0 +1,1 @@
+{"polls":[{"pollId":"p_9feac043c746","envs":["ton.com.br"],"urlPattern":".*(checkout/success).*","trafficPercent":100,"trigger":{"type":"immediate"}}],"ampKey":"305bad241eb600aa75206c49e93d08c2"}

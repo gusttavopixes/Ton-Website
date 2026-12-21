@@ -1,0 +1,1 @@
+function e(r,{locale:t="pt-BR",style:m="decimal",currency:n,minimumFractionDigits:o=2,maximumFractionDigits:c=2}={}){return new Intl.NumberFormat(t,{style:m,currency:n,minimumFractionDigits:o,maximumFractionDigits:c}).format(r)}var i=r=>e(r,{style:"currency",currency:"BRL"});var u=r=>e(r,{style:"percent"}),a=r=>Number((r*100).toFixed(2));export{i as a,u as b,a as c};

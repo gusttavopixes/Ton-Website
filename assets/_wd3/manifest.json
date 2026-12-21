@@ -1,0 +1,2839 @@
+{
+ "entryUrl": "https://www.ton.com.br/oferta-ton?utm_source=google&utm_medium=search&utm_campaign=ac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971&utm_content=190542173497&utm_term=ton&gad_source=1&gad_campaignid=23531703971&gbraid=0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB",
+ "capturedAt": "2026-12-19T14:45:58+00:00",
+ "indexHtml": {
+  "kind": "arquivo",
+  "description": "site vivo aberto com duplo clique (file://): um runtime faz o papel do Service Worker; imagens e vídeos que a página só exibe são lidos de assets/, o resto (CSS, JS, fontes, dados, imagens de WebGL) vai embutido no index.html"
+ },
+ "files": [
+  {
+   "url": "https://leads.api.ton.com.br/v1/",
+   "file": "assets/leads.api.ton.com.br/v1/index__post44136fa3.json",
+   "type": "application/json",
+   "resourceType": "fetch",
+   "size": 45,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-25K53UGR.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-25K53UGR.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 87289,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-2FHTWWFS.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-2FHTWWFS.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 547,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-2IOMFTQZ.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-2IOMFTQZ.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 263,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-2L6FMX4R.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-2L6FMX4R.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 9999,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-3CXBCKTZ.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-3CXBCKTZ.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 2006,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-3ESCI5KN.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-3ESCI5KN.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 3193,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-3HGDQQVG.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-3HGDQQVG.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 409,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-4DEJTNUN.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-4DEJTNUN.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 1856,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-4FOVXPBQ.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-4FOVXPBQ.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 1119,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-4NQTLQKP.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-4NQTLQKP.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 70,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-4RIMF6CX.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-4RIMF6CX.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 113,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-52ZAY37F.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-52ZAY37F.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 495,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-5BXDUTP2.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-5BXDUTP2.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 15320,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-663BIBR6.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-663BIBR6.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 693,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-6S7XKKFT.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-6S7XKKFT.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 11434,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-7SSJ65T6.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-7SSJ65T6.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 737,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-7WW3OLWH.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-7WW3OLWH.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 492,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-AO4KMYNQ.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-AO4KMYNQ.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 389,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-B77VWQM3.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-B77VWQM3.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 426,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-CSV2PDVM.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-CSV2PDVM.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 181,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-DIUMBR4D.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-DIUMBR4D.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 2041,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-E2KDVTWU.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-E2KDVTWU.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 1766,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-E7UTED3H.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-E7UTED3H.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 365,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-EIFNHGMM.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-EIFNHGMM.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 1008,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-EPCRLBXB.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-EPCRLBXB.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 434,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-F7DSEHJ7.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-F7DSEHJ7.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 0,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-G4QIY3ZK.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-G4QIY3ZK.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 125,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-GZHO57QK.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-GZHO57QK.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 389,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-HALDJ3CA.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-HALDJ3CA.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 3409,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-HFSVUZJY.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-HFSVUZJY.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 0,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-HTVOJT26.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-HTVOJT26.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 199,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-HY7JTHUX.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-HY7JTHUX.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 50,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-KHR4D5OZ.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-KHR4D5OZ.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 182864,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-LXLRKID2.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-LXLRKID2.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 0,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-M35XQZKC.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-M35XQZKC.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 1087,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-MHXUDWMI.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-MHXUDWMI.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 445967,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-MUIJ5WNH.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-MUIJ5WNH.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 370,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-MZGO3U5D.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-MZGO3U5D.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 30027,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-NF4S3BFO.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-NF4S3BFO.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 8143,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-NIGYIRSP.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-NIGYIRSP.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 796,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-NMRU64S7.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-NMRU64S7.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 264,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-NQDROK7X.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-NQDROK7X.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 525,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-NWDC3PX3.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-NWDC3PX3.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 141,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-ONOOT4BC.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-ONOOT4BC.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 605,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-OO6L5XBD.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-OO6L5XBD.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 461,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-P3VLTKOY.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-P3VLTKOY.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 970,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-QLAHNDJP.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-QLAHNDJP.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 334,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-RBKGG6V3.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-RBKGG6V3.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 460,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-S4L3FDOJ.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-S4L3FDOJ.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 628,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-THB3EKPJ.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-THB3EKPJ.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 349,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-UE5SEHXB.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-UE5SEHXB.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 249,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-VDWQQ5QB.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-VDWQQ5QB.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 187210,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-WDSLSQLR.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-WDSLSQLR.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 192,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-WQTFFUKH.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-WQTFFUKH.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 6465,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-XA3VT3FV.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-XA3VT3FV.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 214,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-XEFCWRHX.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-XEFCWRHX.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 777,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-ZU7W633C.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/chunk-ZU7W633C.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 6968,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/deserializer.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/deserializer.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 807,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-amplitudeanalytics.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-amplitudeanalytics.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 302089,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-feecalculator.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-feecalculator.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 16505,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-formopenaccount_formopenaccount.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-formopenaccount_formopenaccount.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 4531,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-minibannermodalisland.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-minibannermodalisland.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 1961,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-modalplandetailsdynamicisland.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-modalplandetailsdynamicisland.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 10892,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-offerscontexsetupinsland.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-offerscontexsetupinsland.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 2312,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-qrcodedrawer.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-qrcodedrawer.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 746,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-rexcoupon.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-rexcoupon.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 4411,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-showcaseslider.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-showcaseslider.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 5917,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-tabs.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-tabs.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 977,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-tierslider_index.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/island-tierslider_index.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 4270,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/main.js",
+   "file": "assets/www.ton.com.br/_frsh/js/2dc36ff1d55191968c8e37404898e28da3ab7ff8/main.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 10501,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/equalweb.js?__frsh_c=2dc36ff1d55191968c8e37404898e28da3ab7ff8",
+   "file": "assets/www.ton.com.br/equalweb__qcb177e23.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 12027,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/favicon.ico",
+   "file": "assets/www.ton.com.br/favicon.ico",
+   "type": "image/vnd.microsoft.icon",
+   "resourceType": "other",
+   "size": 15086,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/fonts/Inter-Variable.woff2",
+   "file": "assets/www.ton.com.br/fonts/Inter-Variable.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 72920,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/fonts/TonCondensedVF.woff2",
+   "file": "assets/www.ton.com.br/fonts/TonCondensedVF.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 17260,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/",
+   "file": "assets/www.ton.com.br/index.html",
+   "type": "text/html",
+   "resourceType": "script",
+   "size": 432669,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/as/d/ccm/conversion/1004245178/?random=1797691579763&cv=11&fst=1797691579763&fmt=3&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v9177066903z8830452563za20kzb830452563zd830452563xeaxf4&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938466~115938468~117227715~120213116~120385422~123322201~124896446~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=6_7&rcb=11&evjid=u5hVUzAwlSLcQirIHQ&label=1z5KCMuymokZELqh7t4D&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&gclgs=1&gclst=20763&gcllp=47267618&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=950751608.1797691569&uaa=x86&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=m&oid=GG_449348852.1797691580&oidsrc=3&ecsid=1102714794.1797691569&_tu=CBA&gtb=3&mt=1&gcl_ctr=4~0~3~0&gap.gtb=3&category=acrcp_v1_512&emd=tvd.1&eme=tv.1~&gap.ch=2&_uip=%3A%3A",
+   "file": "assets/www.ton.com.br/mrtgtg/as/d/ccm/conversion/1004245178/index__q34a7e130.gif",
+   "type": "image/gif",
+   "resourceType": "image",
+   "size": 35,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/as/d/ccm/conversion/1004245178/?random=1797691569837&cv=11&fst=1797691569837&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v9177066903z8830452563za20kzb830452563zd830452563xeaxf4&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938466~115938468~117227715~120213116~120385422~123322201~124896446~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=6_7&rcb=11&evjid=sZhVUzAwbUFQhOhMBQ&label=cnkzCKqoqKsZELqh7t4D&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&gclgs=1&gclst=10837&gcllp=47267618&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=950751608.1797691569&uaa=x86&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&oid=GG_1156068803.1797691570&oidsrc=3&ecsid=1102714794.1797691569&_tu=CBA&gtb=3&mt=1&gcl_ctr=2~0~0~0&gap.gtb=3&category=acrcp_v1_512&emd=tvd.1&eme=tv.1~&gap.ch=2&_uip=%3A%3A",
+   "file": "assets/www.ton.com.br/mrtgtg/as/d/ccm/conversion/1004245178/index__q53cc2751__post.gif",
+   "type": "image/gif",
+   "resourceType": "fetch",
+   "size": 35,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/as/d/ccm/conversion/1004245178/?random=1797691580186&cv=11&fst=1797691580186&fmt=3&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v9177066903z8830452563za20kzb830452563zd830452563xeaxf4&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938465~115938469~118131810~120213116~120385422~123322203~125040403~125040411&u_w=390&u_h=664&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=6_23&rcb=17&evjid=vJhVUzAwIW2cyVFUOA&label=1z5KCMuymokZELqh7t4D&capi=2&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&gclgs=1&gclst=21187&gcllp=47267618&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=1318716109.1797691569&uaa=arm&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=1&uam=&uap=iOS&uapv=15_0&uaw=0&ec_mode=m&oid=GG_1460177877.1797691580&oidsrc=3&ecsid=276311387.1797691569&_tu=CBA&gtb=3&mt=1&gcl_ctr=4~0~3~0&gap.gtb=3&category=acrcp_v1_512&emd=tvd.1&eme=tv.1~&gap.ch=2&_uip=%3A%3A",
+   "file": "assets/www.ton.com.br/mrtgtg/as/d/ccm/conversion/1004245178/index__q71491216.gif",
+   "type": "image/gif",
+   "resourceType": "image",
+   "size": 35,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/as/d/ccm/conversion/1004245178/?random=1797691569820&cv=11&fst=1797691569820&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v9177066903z8830452563za20kzb830452563zd830452563xeaxf4&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938465~115938469~118131810~120213116~120385422~123322203~125040403~125040411&u_w=390&u_h=664&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=6_23&rcb=17&evjid=sZhVUzAwLA_8IUvrfw&label=cnkzCKqoqKsZELqh7t4D&capi=2&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&gclgs=1&gclst=10820&gcllp=47267618&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=1318716109.1797691569&uaa=arm&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=1&uam=&uap=iOS&uapv=15_0&uaw=0&ec_mode=a&oid=GG_437218634.1797691570&oidsrc=3&ecsid=276311387.1797691569&_tu=CBA&gtb=3&mt=1&gcl_ctr=2~0~0~0&gap.dlst=0&gap.dlsc=1&gap.gtb=3&category=acrcp_v1_512&emd=tvd.1&eme=tv.1~&gap.ch=2&_uip=%3A%3A",
+   "file": "assets/www.ton.com.br/mrtgtg/as/d/ccm/conversion/1004245178/index__qc580db40__post.gif",
+   "type": "image/gif",
+   "resourceType": "fetch",
+   "size": 35,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/as/d/ccm/conversion/17739194522/?random=1797691578969&cv=11&fst=1797691578969&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v9177066903z8830452563za20kzb830452563zd830452563xeaxf4&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938465~115938469~118131810~120213116~120385422~123322203~125040403~125040411&u_w=390&u_h=664&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=6_23&rcb=17&evjid=uphVUzAw_bgCVPXcsg&label=of9zCLTBw4ccEJrB2opC&capi=2&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&bttype=purchase&oid=1797691578961&value=0&hn=www.googleadservices.com&rdp=1&npa=0&gclgs=1&gclst=19970&gcllp=47267618&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=528452394.1797691569&uaa=arm&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=1&uam=&uap=iOS&uapv=15_0&uaw=0&ec_mode=m&oidsrc=1&ecsid=1343114279.1797691579&_tu=CAI&gtb=3&mt=1&gcl_ctr=3~0~2~0&gap.gtb=3&category=acrcp_v1_512&emd=tvd.1&eme=tv.1~&gap.ch=2&_uip=%3A%3A",
+   "file": "assets/www.ton.com.br/mrtgtg/as/d/ccm/conversion/17739194522/index__q4ff16de0__post.gif",
+   "type": "image/gif",
+   "resourceType": "fetch",
+   "size": 35,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/as/d/ccm/conversion/17739194522/?random=1797691579113&cv=11&fst=1797691579113&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v9177066903z8830452563za20kzb830452563zd830452563xeaxf4&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938466~115938468~117227715~120213116~120385422~123322201~124896446~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=6_7&rcb=11&evjid=u5hVUzAw5sFwwJAXjA&label=of9zCLTBw4ccEJrB2opC&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&bttype=purchase&oid=1797691579109&value=0&hn=www.googleadservices.com&rdp=1&npa=0&gclgs=1&gclst=20114&gcllp=47267618&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=1683329593.1797691569&uaa=x86&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=m&oidsrc=1&ecsid=725857507.1797691579&_tu=CAI&gtb=3&mt=1&gcl_ctr=3~0~2~0&gap.gtb=3&category=acrcp_v1_512&emd=tvd.1&eme=tv.1~&gap.ch=2&_uip=%3A%3A",
+   "file": "assets/www.ton.com.br/mrtgtg/as/d/ccm/conversion/17739194522/index__q7dba8f12__post.gif",
+   "type": "image/gif",
+   "resourceType": "fetch",
+   "size": 35,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/as/d/ccm/conversion/781084937/?random=1797691569441&cv=11&fst=1797691569441&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v9170011733z8830452563za20kzb830452563zd830452563xeaxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131810~119404696~120213116~120385423~123322203~125040403~125040411&u_w=390&u_h=664&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=6_23&rcb=1&evjid=sZhVUzAw0K4dqBd2rw&label=uY-QCKy20sIBEInSufQC&capi=2&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&gclgs=1&gclst=10441&gcllp=47267618&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=1318716109.1797691569&uaa=arm&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=1&uam=&uap=iOS&uapv=15_0&uaw=0&ec_mode=a&oid=GG_385059745.1797691569&oidsrc=3&ecsid=276311387.1797691569&_tu=CBA&gtb=3&mt=1&gcl_ctr=1~0~0~0&gap.dlst=0.1&gap.dlsc=3&gap.gtb=3&category=acrcp_v1_512&emd=tvd.1&eme=tv.1~&gap.ch=1&_uip=%3A%3A",
+   "file": "assets/www.ton.com.br/mrtgtg/as/d/ccm/conversion/781084937/index__q39aa088f__post.gif",
+   "type": "image/gif",
+   "resourceType": "fetch",
+   "size": 35,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/as/d/ccm/conversion/781084937/?random=1797691569369&cv=11&fst=1797691569369&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v9170011733z8830452563za20kzb830452563zd830452563xeaxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117227715~120213116~120385422~123322201~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=6_7&rcb=6&evjid=sZhVUzAwkeEizBBUbA&label=uY-QCKy20sIBEInSufQC&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&gclgs=1&gclst=10370&gcllp=47267618&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=950751608.1797691569&uaa=x86&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=a&oid=GG_1450472479.1797691569&oidsrc=3&ecsid=1102714794.1797691569&_tu=CBA&gtb=3&mt=1&gcl_ctr=1~0~0~0&gap.gtb=3&category=acrcp_v1_512&emd=tvd.1&eme=tv.1~&gap.ch=1&_uip=%3A%3A",
+   "file": "assets/www.ton.com.br/mrtgtg/as/d/ccm/conversion/781084937/index__qce37966a__post.gif",
+   "type": "image/gif",
+   "resourceType": "fetch",
+   "size": 35,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/?id=GTM-NWN5QZ6",
+   "file": "assets/www.ton.com.br/mrtgtg/index__q1b33f8d9.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 723574,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/mdkzSj0eWPITWqIgn9KPRm3SfcaNOiH-ms56CsFl2QYRje9l",
+   "file": "assets/www.ton.com.br/mrtgtg/mdkzSj0eWPITWqIgn9KPRm3SfcaNOiH-ms56CsFl2QYRje9l.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 547386,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/mdkzSj0eWPITXKohm9iPSm_SY4OWf3-7291jWsg0ilMV2z3vZQ",
+   "file": "assets/www.ton.com.br/mrtgtg/mdkzSj0eWPITXKohm9iPSm_SY4OWf3-7291jWsg0ilMV2z3vZQ.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 657352,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/mdkzSj0eWPITXKwmm96JT2ncbZ3TZDrlnpxwQ5g92wBA32sS72U",
+   "file": "assets/www.ton.com.br/mrtgtg/mdkzSj0eWPITXKwmm96JT2ncbZ3TZDrlnpxwQ5g92wBA32sS72U.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 527430,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/mdkzSj0eXeYTXK4nmN2PSmzDON3IZGS_idcqA5A2jAJH72U",
+   "file": "assets/www.ton.com.br/mrtgtg/mdkzSj0eXeYTXK4nmN2PSmzDON3IZGS_idcqA5A2jAJH72U.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 466883,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/mdkzSj0eXeYTXKwont2LS2fDON3IZGS_idcqA5A2jAJH72U",
+   "file": "assets/www.ton.com.br/mrtgtg/mdkzSj0eXeYTXKwont2LS2fDON3IZGS_idcqA5A2jAJH72U.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 459388,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/mdkzSj0eXogIKKkp_L7hOw-9fcaNOiH-ms56CsFl2QYRje9l",
+   "file": "assets/www.ton.com.br/mrtgtg/mdkzSj0eXogIKKkp_L7hOw-9fcaNOiH-ms56CsFl2QYRje9l.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 637956,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/mdlTDCpGbfpdAvV6xo-ED2PAaePTY3-5iM54EsZBmBIBknhMNw16ylND-GOJi8xCbMtqi55EKOi2-UZetDjaDyz-ZGArYkvsTSzfJJbY0EcE1COSg1QbjY3udGincdwnDu1HdG5LTvFvIO1J-4iIGyiKMM3AfheMh_10GrpIgFRHhT1yOGJtxmso213YtcwcHMBpkZw2deHKjC4GwDbWQESIYRLvZQ",
+   "file": "assets/www.ton.com.br/mrtgtg/mdlTDCpGbfpdAvV6xo-ED2PAaePTY3-5iM54EsZBmBIBknhMNw16ylND-GOJi8xCbMtqi55EKOi2-UZe_6276557b.html",
+   "type": "text/html",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/mrtgtg/mdlTDCpGbfpdAvV6xo-ED2PAaePTY3-sktQ5VJptwQcEmm1UZBE3lBAG2XufofguN6RjkJ9dALC-yFZlvHOuIEOFPkhheSjdCRvJSPqa7xwBtyqWt38Tk6qNf2ChUaISLuhuED1Vds5WWONE-5D8HHOqE8rENnvprNtWQ5ZVqiQ6y1NUOmE8lwoEqyaW3Y1Gb9BtndA1drXM72U",
+   "file": "assets/www.ton.com.br/mrtgtg/mdlTDCpGbfpdAvV6xo-ED2PAaePTY3-sktQ5VJptwQcEmm1UZBE3lBAG2XufofguN6RjkJ9dALC-yFZl_c6ce90d0.html",
+   "type": "text/html",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/oferta-ton?utm_source=google&utm_medium=search&utm_campaign=ac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971&utm_content=190542173497&utm_term=ton&gad_source=1&gad_campaignid=23531703971&gbraid=0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB",
+   "file": "assets/www.ton.com.br/oferta-ton__qe1ef1f67.html",
+   "type": "text/html",
+   "resourceType": "document",
+   "size": 226840,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/site.webmanifest?__frsh_c=2dc36ff1d55191968c8e37404898e28da3ab7ff8",
+   "file": "assets/www.ton.com.br/site__qcb177e23.webmanifest",
+   "type": "application/manifest+json",
+   "resourceType": "other",
+   "size": 424,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.ton.com.br/styles.css?revision=2277060886&__frsh_c=2dc36ff1d55191968c8e37404898e28da3ab7ff8",
+   "file": "assets/www.ton.com.br/styles__qc388a594.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 178866,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://ads.mythad.com/log/common/co/api",
+   "file": "assets/ads.mythad.com/log/common/co/api__post65b725c6.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 2533,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://ads.mythad.com/log/common/co/api",
+   "file": "assets/ads.mythad.com/log/common/co/api__post6f9ba42a.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 2551,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://ads.mythad.com/rest/n/adintl/ad/checkPixel",
+   "file": "assets/ads.mythad.com/rest/n/adintl/ad/checkPixel__post43e6e05a.json",
+   "type": "application/json",
+   "resourceType": "ping",
+   "size": 188,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://ads.mythad.com/rest/n/adintl/ad/checkPixel",
+   "file": "assets/ads.mythad.com/rest/n/adintl/ad/checkPixel__post8931b29e.json",
+   "type": "application/json",
+   "resourceType": "ping",
+   "size": 198,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://ads.mythad.com/rest/n/adintl/ad/getPixelConfig?pixelId=294166106248303&pageId=pageId-1797691570286-9651263880048",
+   "file": "assets/ads.mythad.com/rest/n/adintl/ad/getPixelConfig__qaa328edb.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 427,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://ads.mythad.com/rest/n/adintl/ad/getPixelConfig?pixelId=294166106248303&pageId=pageId-1797691569991-4285226146611",
+   "file": "assets/ads.mythad.com/rest/n/adintl/ad/getPixelConfig__qb11f57d5.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 432,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://ads.mythad.com/rest/n/adintl/gray/getGrayInfo",
+   "file": "assets/ads.mythad.com/rest/n/adintl/gray/getGrayInfo__post90831361.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 245,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://api.ipify.org/?format=jsonp&callback=getIPV4",
+   "file": "assets/api.ipify.org/index__qcf196756.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 32,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://api.lab.amplitude.com/sdk/v2/vardata?v=0",
+   "file": "assets/api.lab.amplitude.com/sdk/v2/vardata__qf2004700.json",
+   "type": "application/json",
+   "resourceType": "fetch",
+   "size": 4713,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://app.securiti.ai/core/v1/utils/geo/location",
+   "file": "assets/app.securiti.ai/core/v1/utils/geo/location.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 938,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://bzr.openai.com/v1/sdk/events?pid=KokVBLtbDxZPJo6iQXZr7x&st=oaiq-web&sv=0.1.106&t=1797691571254&ec=3",
+   "file": "assets/bzr.openai.com/v1/sdk/events__q35aaf0be__post530da7b7.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 202,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://bzr.openai.com/v1/sdk/events?pid=KokVBLtbDxZPJo6iQXZr7x&st=oaiq-web&sv=0.1.106&t=1797691571063&ec=3",
+   "file": "assets/bzr.openai.com/v1/sdk/events__q8e2a551b__postb77c0f01.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 202,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://bzrcdn.openai.com/pixel-config/v1/KokVBLtbDxZPJo6iQXZr7x.json",
+   "file": "assets/bzrcdn.openai.com/pixel-config/v1/KokVBLtbDxZPJo6iQXZr7x.json",
+   "type": "application/json",
+   "resourceType": "fetch",
+   "size": 44,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://bzrcdn.openai.com/sdk/oaiq.min.js",
+   "file": "assets/bzrcdn.openai.com/sdk/oaiq.min.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 119480,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+   "file": "assets/c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+   "type": "application/json",
+   "resourceType": "fetch",
+   "size": 251,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+   "file": "assets/c.amazon-adsystem.com/aat/amzn.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 47061,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://cdn-prod.securiti.ai/consent/cookie-consent-latest.css",
+   "file": "assets/cdn-prod.securiti.ai/consent/cookie-consent-latest.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 81976,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://cdn-prod.securiti.ai/consent/cookie-consent-sdk-loader-strict-csp.js",
+   "file": "assets/cdn-prod.securiti.ai/consent/cookie-consent-sdk-loader-strict-csp.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 17301,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://cdn-prod.securiti.ai/consent/cookie-consent-sdk-strict-csp-latest.js",
+   "file": "assets/cdn-prod.securiti.ai/consent/cookie-consent-sdk-strict-csp-latest.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 615827,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://cdn-prod.securiti.ai/consent/cookie_banner/72a4c2b6-dd5f-42b7-b876-9ff36f37c77e/fcda5bf0-3718-48d1-a84e-1c08455b2c99/config_active.json",
+   "file": "assets/cdn-prod.securiti.ai/consent/cookie_banner/72a4c2b6-dd5f-42b7-b876-9ff36f37c77e/fcda5bf0-3718-48d1-a84e-1c08455b2c99/config_active.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 372,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://cdn-prod.securiti.ai/consent/cookie_banner/72a4c2b6-dd5f-42b7-b876-9ff36f37c77e/fcda5bf0-3718-48d1-a84e-1c08455b2c99/en.json",
+   "file": "assets/cdn-prod.securiti.ai/consent/cookie_banner/72a4c2b6-dd5f-42b7-b876-9ff36f37c77e/fcda5bf0-3718-48d1-a84e-1c08455b2c99/en.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 104891,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://cdn-prod.securiti.ai/consent/cookie_banner/72a4c2b6-dd5f-42b7-b876-9ff36f37c77e/fcda5bf0-3718-48d1-a84e-1c08455b2c99/pt-br.json",
+   "file": "assets/cdn-prod.securiti.ai/consent/cookie_banner/72a4c2b6-dd5f-42b7-b876-9ff36f37c77e/fcda5bf0-3718-48d1-a84e-1c08455b2c99/pt-br.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 107796,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://cdn-prod.securiti.ai/consent/styles/72a4c2b6-dd5f-42b7-b876-9ff36f37c77e/fcda5bf0-3718-48d1-a84e-1c08455b2c99.css",
+   "file": "assets/cdn-prod.securiti.ai/consent/styles/72a4c2b6-dd5f-42b7-b876-9ff36f37c77e/fcda5bf0-3718-48d1-a84e-1c08455b2c99.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 1014,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://cdn.equalweb.com/assets/data/lang.json",
+   "file": "assets/cdn.equalweb.com/assets/data/lang.json",
+   "type": "application/json",
+   "resourceType": "fetch",
+   "size": 1149,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://cdn.equalweb.com/assets/data/methods.json",
+   "file": "assets/cdn.equalweb.com/assets/data/methods.json",
+   "type": "application/json",
+   "resourceType": "fetch",
+   "size": 3705,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://cdn.equalweb.com/assets/images/1.svg",
+   "file": "assets/cdn.equalweb.com/assets/images/1.svg",
+   "type": "image/svg+xml",
+   "resourceType": "fetch",
+   "size": 1941,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://cdn.equalweb.com/assets/locale/pt.json",
+   "file": "assets/cdn.equalweb.com/assets/locale/pt.json",
+   "type": "application/json",
+   "resourceType": "fetch",
+   "size": 1007,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://cdn.equalweb.com/assets/scripts/classManager.js",
+   "file": "assets/cdn.equalweb.com/assets/scripts/classManager.js",
+   "type": "application/javascript",
+   "resourceType": "fetch",
+   "size": 2263,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://cdn.equalweb.com/core/5.3.1/accessibility.js",
+   "file": "assets/cdn.equalweb.com/core/5.3.1/accessibility.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 47751,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://cdn.equalweb.com/style/btncolor.css",
+   "file": "assets/cdn.equalweb.com/style/btncolor.css",
+   "type": "text/css",
+   "resourceType": "fetch",
+   "size": 105,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://cdn.equalweb.com/style/shadow_style.css",
+   "file": "assets/cdn.equalweb.com/style/shadow_style.css",
+   "type": "text/css",
+   "resourceType": "fetch",
+   "size": 18327,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/vlibras-portal@v7.12.3/app/assets/images/vlibras-access.svg",
+   "file": "assets/cdn.jsdelivr.net/gh/spbgovbr-vlibras/vlibras-portal@v7.12.3/app/assets/images/vlibras-access.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 2573,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/vlibras-portal@v7.12.3/app/assets/images/vlibras-popup.webp",
+   "file": "assets/cdn.jsdelivr.net/gh/spbgovbr-vlibras/vlibras-portal@v7.12.3/app/assets/images/vlibras-popup.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 13174,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/vlibras-portal@v7.12.3/app/vlibras-plugin.js",
+   "file": "assets/cdn.jsdelivr.net/gh/spbgovbr-vlibras/vlibras-portal@v7.12.3/app/vlibras-plugin.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 2368,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/260eac2a-58f3-4e17-a13c-045531ff126e/calculator-image-mock-2.png?w=365&h=480",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/260eac2a-58f3-4e17-a13c-045531ff126e/calculator-image-mock-2__q241af84f.png",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 22756,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/635a5565-6fd7-4ad4-a042-1f21ace18631/oferta-ton-banner-mobile.png?w=1920&h=932",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/635a5565-6fd7-4ad4-a042-1f21ace18631/oferta-ton-banner-mobile__q91b35e44.png",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 16878,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/705f74a9-90a9-4471-91d9-d3a01142bad1/t3-smart-showcase-new.webp?w=316&h=240",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/705f74a9-90a9-4471-91d9-d3a01142bad1/t3-smart-showcase-new__q394cda57.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 5996,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/83adcae6-c05c-4a55-aaaf-ae1bf09030bf/oferta-ton-banner-desktop.png?w=1920&h=1080",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/83adcae6-c05c-4a55-aaaf-ae1bf09030bf/oferta-ton-banner-desktop__q9b6a3fc8.png",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 37586,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/8750a30f-942c-4987-ba8f-02f5fbbb0f28/tabs-conta-ton.png?w=1632&h=552",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/8750a30f-942c-4987-ba8f-02f5fbbb0f28/tabs-conta-ton__qd5cc81f8.png",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 52526,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/9db63329-63d1-4ede-bd5f-bf3f5e6904f9/tabs-conta-ton-mobile.png?w=1632&h=552",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/9db63329-63d1-4ede-bd5f-bf3f5e6904f9/tabs-conta-ton-mobile__qd5cc81f8.png",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 28516,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/cf6e7548-fd20-49a8-a499-615ddfd685ae/vazio.webp?w=439&h=399",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/cf6e7548-fd20-49a8-a499-615ddfd685ae/vazio__q1a916623.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 396,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/cf6e7548-fd20-49a8-a499-615ddfd685ae/vazio.webp?w=660&h=600",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/cf6e7548-fd20-49a8-a499-615ddfd685ae/vazio__q7cb9d74d.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 776,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/e228b2f0-4669-4f0c-b72a-fb59c3753002/t2-showcase-new.webp?w=316&h=240",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/e228b2f0-4669-4f0c-b72a-fb59c3753002/t2-showcase-new__q394cda57.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 4326,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/ef9a2a51-365f-4358-bd1f-40a6e72182ee/t1-showcase-new.webp?w=316&h=240",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/ef9a2a51-365f-4358-bd1f-40a6e72182ee/t1-showcase-new__q394cda57.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 3870,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/f0a523dd-722b-4633-88ed-c3c33b8d37f3/t3-showcase-new.webp?w=316&h=240",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/f0a523dd-722b-4633-88ed-c3c33b8d37f3/t3-showcase-new__q394cda57.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 6898,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/image-service/incoming/ton/f5a7e84b-827f-427c-8079-a0f5e2591491/calculator-image-mock-2-desktop.png?w=365&h=480",
+   "file": "assets/martech-web-cdn.stone.com.br/image-service/incoming/ton/f5a7e84b-827f-427c-8079-a0f5e2591491/calculator-image-mock-2-desktop__q241af84f.png",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 19748,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/046b85f2-beb0-403e-9f25-a0d1315ee44d/flag-alelo.svg?w=48&h=48",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/046b85f2-beb0-403e-9f25-a0d1315ee44d/flag-alelo__q086d8c0c.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 4972,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/0623b253-f500-4750-bf79-82dfb15035cc/minibanner-desktop.svg",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/0623b253-f500-4750-bf79-82dfb15035cc/minibanner-desktop.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 62760,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/0cdb0ba2-71fa-40c7-92e5-1d970a500179/flag-ticket.svg?w=38&h=38",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/0cdb0ba2-71fa-40c7-92e5-1d970a500179/flag-ticket__qf0a2fab5.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 3327,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/0e79068a-7327-48e4-8bb2-8c597f36bf18/logo-youtube.svg?w=24&h=24",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/0e79068a-7327-48e4-8bb2-8c597f36bf18/logo-youtube__q5c71d7d7.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 442,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/28b5450d-9136-46f2-9ce2-bd4cb354dd78/flag-vr.svg?w=38&h=38",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/28b5450d-9136-46f2-9ce2-bd4cb354dd78/flag-vr__qf0a2fab5.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 630,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/2c1de1c9-cb11-4884-b5b7-87e65fc42a6d/maquininha-40x40-optimized.png",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/2c1de1c9-cb11-4884-b5b7-87e65fc42a6d/maquininha-40x40-optimized.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 3149,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/3a86c829-fb63-4d91-b181-57ba61c0d47c/flag-pluxee.svg?w=58&h=58",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/3a86c829-fb63-4d91-b181-57ba61c0d47c/flag-pluxee__q12c2bf7a.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 2499,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/436f1ffb-d64c-4533-9ccc-e98bb5a6c2d4/flag-up.svg?w=29&h=29",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/436f1ffb-d64c-4533-9ccc-e98bb5a6c2d4/flag-up__q420c47a2.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 1099,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/7d60e8e7-769a-44ee-8674-5e47a3c24357/flag-personal.svg?w=48&h=48",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/7d60e8e7-769a-44ee-8674-5e47a3c24357/flag-personal__q086d8c0c.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 21001,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/9fe0b7b8-f09d-4f38-8a6b-62e09fc27aea/logo-facebook.svg?w=24&h=24",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/9fe0b7b8-f09d-4f38-8a6b-62e09fc27aea/logo-facebook__q5c71d7d7.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 1295,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/a25181f4-82d7-4534-a903-1aef38a21b6d/flag-elo.svg?w=58&h=58",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/a25181f4-82d7-4534-a903-1aef38a21b6d/flag-elo__q12c2bf7a.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 2449,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/a275c9e3-2f24-4ea3-8477-69d5d6daebfe/logo-ton-rebranding-verde-escuro.svg?w=84&h=84",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/a275c9e3-2f24-4ea3-8477-69d5d6daebfe/logo-ton-rebranding-verde-escuro__q10a7150a.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 2572,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/a3396956-980c-41ca-9a2c-ca8c6b8bce92/flag-banes.svg?w=48&h=48",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/a3396956-980c-41ca-9a2c-ca8c6b8bce92/flag-banes__q086d8c0c.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 10605,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/bcf36215-ab5a-49ec-a4c4-6d47ac2ddd5c/minibanner-mobile.svg",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/bcf36215-ab5a-49ec-a4c4-6d47ac2ddd5c/minibanner-mobile.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 94911,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/bf9fb2ed-983d-4ed0-8c6e-7c1795ee18e4/flag-amex.svg?w=58&h=58",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/bf9fb2ed-983d-4ed0-8c6e-7c1795ee18e4/flag-amex__q12c2bf7a.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 6040,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/d4c2f157-4bba-462c-9b40-6c303c567f60/logo-instagram.svg?w=24&h=24",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/d4c2f157-4bba-462c-9b40-6c303c567f60/logo-instagram__q5c71d7d7.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 977,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/df654ffd-8034-433f-9bdc-6114011d6f29/flag-mastercard.svg?w=58&h=58",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/df654ffd-8034-433f-9bdc-6114011d6f29/flag-mastercard__q12c2bf7a.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 1683,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/e6b249d6-d7e6-48aa-a84b-7723822fa8ef/flag-visa.svg?w=58&h=58",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/e6b249d6-d7e6-48aa-a84b-7723822fa8ef/flag-visa__q12c2bf7a.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 1792,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/f1dbd9eb-ebe4-44d1-8be6-43110a40edf1/logo-x.svg?w=24&h=24",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/f1dbd9eb-ebe4-44d1-8be6-43110a40edf1/logo-x__q5c71d7d7.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 336,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/ff05a1bc-cfe3-4bbb-b1a1-b16aac125380/logo-ton-rebranding-branco.svg",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/ff05a1bc-cfe3-4bbb-b1a1-b16aac125380/logo-ton-rebranding-branco.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 2572,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://martech-web-cdn.stone.com.br/incoming/ton/ffc3894d-8f67-43b6-9fe1-1f1c1be0ef75/flag-goodcard.svg?w=48&h=48",
+   "file": "assets/martech-web-cdn.stone.com.br/incoming/ton/ffc3894d-8f67-43b6-9fe1-1f1c1be0ef75/flag-goodcard__q086d8c0c.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 8870,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__post070f136d.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__post2cbcc75f.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__post30adf771.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__post353558c1.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__post65e87604.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__post662288ee.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__post6b3e7a01.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__post70353c9f.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__post82f10912.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__posta27673d5.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__posta85a27f5.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__posta88d0fb8.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__postd803e8f5.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events",
+   "file": "assets/mrt-svc-gtm-cloud-stg.stone.com.br/GTM-NWN5QZ6/events__poste9358935.bin",
+   "type": "ping",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 403,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://s.pinimg.com/ct/core.js",
+   "file": "assets/s.pinimg.com/ct/core.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 8285,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://s.pinimg.com/ct/lib/main.616d7d37.js",
+   "file": "assets/s.pinimg.com/ct/lib/main.616d7d37.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 167427,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://s21-def.ap4r.com/kos/s101/nlav112572/pixel/checkPixel.js?sdkid=294166106248303&lib=kwaiq",
+   "file": "assets/s21-def.ap4r.com/kos/s101/nlav112572/pixel/checkPixel__q97c1c12f.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 54078,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://s21-def.ap4r.com/kos/s101/nlav112572/pixel/core.js?sdkid=294166106248303&lib=kwaiq",
+   "file": "assets/s21-def.ap4r.com/kos/s101/nlav112572/pixel/core__q97c1c12f.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 213974,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://s21-def.ap4r.com/kos/s101/nlav112572/pixel/events.js?sdkid=294166106248303&lib=kwaiq",
+   "file": "assets/s21-def.ap4r.com/kos/s101/nlav112572/pixel/events__q97c1c12f.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 14167,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://sites-cms-deco-prd.s3.us-east-1.amazonaws.com/incoming/ton/e8e96ef4-9b78-4b1f-b9c3-dbb1a90ee19e/fav-icon-ton-white.png",
+   "file": "assets/sites-cms-deco-prd.s3.us-east-1.amazonaws.com/incoming/ton/e8e96ef4-9b78-4b1f-b9c3-dbb1a90ee19e/fav-icon-ton-white.png",
+   "type": "image/png",
+   "resourceType": "other",
+   "size": 1910,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://stone-polls.pages.dev/polls/index.json",
+   "file": "assets/stone-polls.pages.dev/polls/index.json",
+   "type": "application/json",
+   "resourceType": "fetch",
+   "size": 195,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://stone-polls.pages.dev/widget.v1.js?global",
+   "file": "assets/stone-polls.pages.dev/widget.v1__q9027cc5a.js",
+   "type": "application/javascript",
+   "resourceType": "script",
+   "size": 43373,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://www.datadoghq-browser-agent.com/us3/v6/datadog-rum.js",
+   "file": "assets/www.datadoghq-browser-agent.com/us3/v6/datadog-rum.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 183590,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile",
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=1&auid=950751608.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=AW-781084937&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1387062653.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&gtb=3&gtm=45892e6cg1v9170011733za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117227715~120213116~120385422~123322201~125040403~125040411&tft=1797691569384&tfd=10218&gap.gtb=3&tids=AW-781084937&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q0c79ecfc__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&auid=1318716109.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=AW-781084937&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1702887764.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&gtb=3&gtm=45892e6cg1v9170011733za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131810~119404696~120213116~120385423~123322203~125040403~125040411&tft=1797691569455&tfd=10295&gap.gtb=3&tids=AW-781084937&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q12af709e__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=0&ae=g&auid=950751608.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=AW-17739194522&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1387062653.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&_tu=CA&gtb=3&gtm=45892e6cg1v9177066903z8830452563za20kzb830452563zd830452563xeaxf4&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938466~115938468~117227715~120213116~120385422~123322201~124896446~125040403~125040411&tft=1797691569855&tfd=10690&gap.gtb=3&tids=AW-17739194522&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q26cf7423__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&auid=1318716109.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=AW-16744207968&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1702887764.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&gtb=3&gtm=45892e6cg1v9215788857za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131810~120213116~120385423~123322203~125040403~125040411&tft=1797691569682&tfd=10522&gap.gtb=3&tids=AW-16744207968&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q27b80e46__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=0&auid=950751608.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=DC-16917049&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1387062653.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&gtb=3&gtm=45c92e6cg1v9251044037za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~117227715~119404697~120213116~120385423~123322201~124896445~125040403~125040411&tft=1797691569507&tfd=10341&gap.gtb=3&tids=DC-16917049&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q2d24f08d__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&auid=950751608.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=AW-16744207968&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1387062653.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&gtb=3&gtm=45892e6cg1v9215788857za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117227715~120213116~120385423~123322201~125040403~125040411&tft=1797691569595&tfd=10429&gap.gtb=3&tids=AW-16744207968&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q37486bf6__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=10&frm=0&apvc=0&auid=1318716109.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=DC-14677452&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1702887764.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&ep.user_data_mode=a&gtb=3&gtm=45c92e6cg1v9188972745za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938468~118131810~120213116~120385423~123322203~124896445~125040403~125040411&tft=1797691569332&tfd=10172&gap.dlst=0.19&gap.dlsc=9&gap.gtb=3&tids=DC-14677452&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q39dab113__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=0&ae=g&auid=1318716109.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=AW-17739194522&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1702887764.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&_tu=CA&gtb=3&gtm=45892e6cg1v9177066903z8830452563za20kzb830452563zd830452563xeaxf4&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938465~115938469~118131810~120213116~120385422~123322203~125040403~125040411&tft=1797691569837&tfd=10677&gap.gtb=3&tids=AW-17739194522&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q465787ff__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=1&ae=g&auid=1683329593.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1387062653.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&ep.ads_data_redaction=0&gdid=dZGM5Yj&gtb=1&gtm=45E92e6cg1v830452563za204zd830452563xeaxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117227715~120385423~121049589~123322201~125040403~125040411&tft=1797691569152&tfd=9986&gap.gtb=1&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q6e1208c6__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=0&auid=1318716109.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=AW-1004245178&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1702887764.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&gtb=3&gtm=45892e6cg1v9177066903za20szb830452563zd830452563xecxf4&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938465~115938469~118131810~120213116~120385422~123322203~125040403~125040411&tft=1797691569835&tfd=10676&gap.gtb=3&tids=AW-1004245178~AW-17739194522&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q9279ef78__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&auid=1318716109.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=DC-16917049&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1702887764.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&gtb=3&gtm=45c92e6cg1v9251044037za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118131810~120213116~120385423~123322203~124411062~124896446~125040403~125040411&tft=1797691569189&tfd=10030&gap.gtb=3&tids=DC-16917049&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__q9592b42b__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&ae=g&auid=950751608.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=AW-781084937&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1387062653.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&_tu=CA&gtb=3&gtm=45892e6cg1v9170011733z8830452563za20kzb830452563zd830452563xeaxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117227715~120213116~120385422~123322201~125040403~125040411&tft=1797691569386&tfd=10220&gap.gtb=3&tids=AW-781084937&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__qa505e442__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=0&auid=950751608.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=AW-1004245178&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1387062653.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&gtb=3&gtm=45892e6cg1v9177066903za20szb830452563zd830452563xecxf4&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938466~115938468~117227715~120213116~120385422~123322201~124896446~125040403~125040411&tft=1797691569854&tfd=10688&gap.gtb=3&tids=AW-1004245178~AW-17739194522&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__qa76bf365__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=1&ae=g&auid=528452394.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1702887764.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&ep.ads_data_redaction=0&gdid=dZGM5Yj&gtb=1&gtm=45E92e6cg1v830452563za204zd830452563xeaxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118131810~120385422~121049589~123322203~125040403~125040411&tft=1797691568978&tfd=9818&gap.gtb=1&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__qae947b5f__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&ae=g&auid=1318716109.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=AW-781084937&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1702887764.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&_tu=CA&gtb=3&gtm=45892e6cg1v9170011733z8830452563za20kzb830452563zd830452563xeaxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131810~119404696~120213116~120385423~123322203~125040403~125040411&tft=1797691569457&tfd=10297&gap.gtb=3&tids=AW-781084937&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__qe6068f86__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=0&auid=950751608.1797691569&dt=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&tid=DC-14677452&en=page_view&gclid=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&dl=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&scrsrc=www.ton.com.br&gad_source=1&gad_source_src=2&lps=1&rnd=1387062653.1797691569&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&navt=n&npa=0&gdid=dZGM5Yj&ep.user_data_mode=a&gtb=3&gtm=45c92e6cg1v9188972745za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~117227715~119404697~120213116~120385423~123322201~124411063~124896446~125040403~125040411&tft=1797691569672&tfd=10506&gap.gtb=3&tids=DC-14677452&fmt=8",
+   "file": "assets/www.google.com/ccm/collect__qe7a56024__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/gmp/conversion;src=14677452;type=sitet0;cat=ton000;rcb=10;ord=7958241100079;npa=0;auiddc=1318716109.1797691569;gclgs=1;gclst=10323;gcllp=47267618;gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB;u1=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB;u2=undefined;u3=ecommerce.purchase.products;u4=undefined;u5=undefined;u6=NaN;u7=undefined;gdid=dZGM5Yj;uaa=arm;uab=64;uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0;uamb=1;uam=;uap=iOS;uapv=15_0;uaw=0;pscdl=noapi;frm=0;user_data_mode=m;_tu=KFA;gtb=3;gtm=45c92e6cg1v9188972745z8830452563za20kzb830452563zd830452563xeaxf4;gcd=13l3l3l3l1l1;dma=0;dc_fmt=4;tag_exp=115616986~115938465~115938468~118131810~120213116~120385423~123322203~124896445~125040403~125040411;epver=2;gap.gtb=3;em=tv.1;emd=tvd.1;dc_random=1797691569_6VAaBWc2t7AZCci0kn9OKeUANOa0ACYEfA;~oref=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB?",
+   "file": "assets/www.google.com/gmp/conversion;src=14677452;type=sitet0;cat=ton000;rcb=10;ord=7958241100079;npa=0;au_c1d20cb0.gif",
+   "type": "image/gif",
+   "resourceType": "fetch",
+   "size": 42,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/gmp/conversion;src=14677452;type=sitet0;cat=ton000;rcb=9;ord=3616410078331;npa=0;auiddc=950751608.1797691569;gclgs=1;gclst=10663;gcllp=47267618;gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB;u1=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB;u2=undefined;u3=ecommerce.purchase.products;u4=undefined;u5=undefined;u6=NaN;u7=undefined;gdid=dZGM5Yj;uaa=x86;uab=64;uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0;uamb=0;uam=;uap=macOS;uapv=10_15_7;uaw=0;pscdl=noapi;frm=0;user_data_mode=m;_tu=KFA;gtb=3;gtm=45c92e6cg1v9188972745z8830452563za20kzb830452563zd830452563xeaxf4;gcd=13l3l3l3l1l1;gclaw_src=2_1;dma=0;dc_fmt=4;tag_exp=115616985~115938466~115938468~117227715~119404697~120213116~120385423~123322201~124411063~124896446~125040403~125040411;epver=2;gap.gtb=3;em=tv.1;emd=tvd.1;dc_random=1797691569_A6FOqC2966680Sn2MtmhOU6_mbnDsb2xhg;~oref=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB?",
+   "file": "assets/www.google.com/gmp/conversion;src=14677452;type=sitet0;cat=ton000;rcb=9;ord=3616410078331;npa=0;aui_aa80b8e9.gif",
+   "type": "image/gif",
+   "resourceType": "fetch",
+   "size": 42,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/1004245178/?random=1797691569801&cv=11&fst=1797691569801&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9177066903za20szb830452563zd830452563xecxf4&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938466~115938468~117227715~120213116~120385422~123322201~124896446~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_3&rcb=11&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=950751608.1797691569&uaa=x86&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&gtb=3&data=event%3Dgtag.config&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/1004245178/index__q07a967dc__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/1004245178/?random=1797691569786&cv=11&fst=1797691569786&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9177066903za20szb830452563zd830452563xecxf4&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938465~115938469~118131810~120213116~120385422~123322203~125040403~125040411&u_w=390&u_h=664&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_19&rcb=17&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=1318716109.1797691569&uaa=arm&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=1&uam=&uap=iOS&uapv=15_0&uaw=0&gtb=3&data=event%3Dgtag.config&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/1004245178/index__q2a423570__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/16744207968/?random=1797691569637&cv=11&fst=1797691569637&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9215788857za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131810~120213116~120385423~123322203~125040403~125040411&u_w=390&u_h=664&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_19&rcb=14&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=1318716109.1797691569&uaa=arm&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=1&uam=&uap=iOS&uapv=15_0&uaw=0&gtb=3&data=event%3Dgtag.config&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/16744207968/index__q17c46bcf__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/16744207968/?random=1797691569561&cv=11&fst=1797691569561&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9215788857za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117227715~120213116~120385423~123322201~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_3&rcb=8&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=950751608.1797691569&uaa=x86&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&gtb=3&data=event%3Dgtag.config&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/16744207968/index__q74445ced__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/17739194522/?random=1797691569823&cv=11&fst=1797691569823&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9177066903za20szb830452563zd830452563xecxf4&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938466~115938468~117227715~120213116~120385422~123322201~124896446~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_3&rcb=11&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=950751608.1797691569&uaa=x86&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&gtb=3&data=event%3Dgtag.config&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/17739194522/index__q4c5672fa__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/17739194522/?random=1797691569826&cv=11&fst=1797691569826&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9177066903z8830452563za20kzb830452563zd830452563xeaxf4&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938465~115938469~118131810~120213116~120385422~123322203~125040403~125040411&u_w=390&u_h=664&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_19&rcb=17&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=1318716109.1797691569&uaa=arm&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=1&uam=&uap=iOS&uapv=15_0&uaw=0&_tu=CA&gtb=3&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/17739194522/index__q76fb28dd__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/17739194522/?random=1797691569842&cv=11&fst=1797691569842&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9177066903z8830452563za20kzb830452563zd830452563xeaxf4&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938466~115938468~117227715~120213116~120385422~123322201~124896446~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_3&rcb=11&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=950751608.1797691569&uaa=x86&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&gtb=3&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/17739194522/index__qb0ca9706__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/17739194522/?random=1797691569808&cv=11&fst=1797691569808&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9177066903za20szb830452563zd830452563xecxf4&gcd=13l3l3R3l5l1&dma=0&tag_exp=115616985~115938465~115938469~118131810~120213116~120385422~123322203~125040403~125040411&u_w=390&u_h=664&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_19&rcb=17&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=1318716109.1797691569&uaa=arm&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=1&uam=&uap=iOS&uapv=15_0&uaw=0&gtb=3&data=event%3Dgtag.config&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/17739194522/index__qd252e118__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/781084937/?random=1797691569326&cv=11&fst=1797691569326&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9170011733za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117227715~120213116~120385422~123322201~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_3&rcb=6&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=950751608.1797691569&uaa=x86&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&gtb=3&data=event%3Dgtag.config&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/781084937/index__q42baace6__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/781084937/?random=1797691569399&cv=11&fst=1797691569399&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9170011733za20szb830452563zd830452563xecxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131810~119404696~120213116~120385423~123322203~125040403~125040411&u_w=390&u_h=664&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_19&rcb=1&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=1318716109.1797691569&uaa=arm&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=1&uam=&uap=iOS&uapv=15_0&uaw=0&gtb=3&data=event%3Dgtag.config&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/781084937/index__q6201351a__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/781084937/?random=1797691569447&cv=11&fst=1797691569447&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9170011733z8830452563za20kzb830452563zd830452563xeaxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131810~119404696~120213116~120385423~123322203~125040403~125040411&u_w=390&u_h=664&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_19&rcb=1&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=1318716109.1797691569&uaa=arm&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=1&uam=&uap=iOS&uapv=15_0&uaw=0&_tu=CA&gtb=3&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/781084937/index__qd3d76567__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "mobile"
+   ]
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/781084937/?random=1797691569376&cv=11&fst=1797691569376&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9170011733z8830452563za20kzb830452563zd830452563xeaxf4&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117227715~120213116~120385422~123322201~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fwww.ton.com.br%2Foferta-ton%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3Dac_ton_perf_web_gg_search_cov_pos_branded_aon_Max_ID_23531703971%26utm_content%3D190542173497%26utm_term%3Dton%26gad_source%3D1%26gad_campaignid%3D23531703971%26gbraid%3D0AAAAAC6OaQnhtud6qBTGdhYqMhDHwC6Yh%26gclid%3DCj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&gclaw_src=2_3&rcb=6&frm=0&tiba=Pix%20gr%C3%A1tis%20ilimitado%20com%20menores%20taxas%20e%20maquininhas%20do%20Brasil&gdid=dZGM5Yj&hn=www.googleadservices.com&npa=0&gclaw=Cj0KCQiA85jZBhCrARIsAE592k8Z1x7vSYUpTc_Rq3BxQKW7hWTQMwXTb3dvokh5yUTzGc-OHo1191QaAtcUEALw_wcB&pscdl=noapi&auid=950751608.1797691569&uaa=x86&uab=64&uafvl=Chromium%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&_tu=CA&gtb=3&gap.gtb=3&ept=68&gcp=5",
+   "file": "assets/www.google.com/rmkt/collect/781084937/index__qeeb889dd__post.bin",
+   "type": "fetch",
+   "resourceType": "fetch",
+   "size": 0,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  }
+ ]
+}

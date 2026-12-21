@@ -1,0 +1,1 @@
+import{a as s}from"./chunk-NIGYIRSP.js";import{D as p}from"./chunk-VDWQQ5QB.js";import{a as r}from"./chunk-EPCRLBXB.js";function f({title:e={},subtitle:t={},description:a,qrCode:o={},storeApp:i=[],className:n}){let m=s(o.href);return r(p,{title:e,subtitle:t,description:a,qrCode:o.withParams?{...o,href:m}:o,storeApp:i,className:n})}export{f as a};

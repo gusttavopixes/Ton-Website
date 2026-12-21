@@ -1,0 +1,1 @@
+function i(){return[{anticipationLabel:"1 dia \xFAtil",anticipationValue:"one-business-day",anticipationDelay:1,liquidationType:"business-day"},{anticipationLabel:"Na hora",anticipationValue:"same-day",anticipationDelay:0,liquidationType:"daily"}]}export{i as a};

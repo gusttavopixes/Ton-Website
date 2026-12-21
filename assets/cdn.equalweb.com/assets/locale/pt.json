@@ -1,0 +1,26 @@
+{
+  "closeBtn": "Fechar << Diálogo >>",
+  "a11yBtn": {
+    "txt": "Acessibilidade",
+    "tip": "Abra o menu de opções de acessibilidade",
+    "drag": "Explore suas opções de acessibilidade"
+  },
+  "blindNotif": {
+    "note": "Observação: este site inclui um sistema de acessibilidade.",
+    "keys": "Pressione Control-F11 para ajustar o site para pessoas com deficiências visuais que usam um leitor de tela; Pressione Control-F10 para abrir um menu de acessibilidade."
+  },
+  "shortcuts": {
+    "a11yMenu": "Pressione Enter para acessar o menu de acessibilidade",
+    "a11yMenuMobile": "Pressione para acessar o menu",
+    "blind": {
+      "txt": "Pressione Enter para acessar acessibilidade para pessoas cegas",
+      "mobileTxt": "Imprensa para acessibilidade para pessoas cegas",
+      "sup": " que usam leitores de tela"
+    },
+    "keyboard": "Pressione Enter para Navegação pelo Teclado"
+  },
+  "freemsg": {
+    "msg1": "Versão limitada, solução gratuita.",
+    "msg2": "Saber mais"
+  }
+}

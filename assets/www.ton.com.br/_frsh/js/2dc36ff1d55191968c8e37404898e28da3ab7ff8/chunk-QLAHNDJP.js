@@ -1,0 +1,1 @@
+import{g as o}from"./chunk-VDWQQ5QB.js";import{b as r}from"./chunk-GZHO57QK.js";import{a as n}from"./chunk-EPCRLBXB.js";function i(e){return(e||"").replace(/font-size:\s*(\d+)pt/g,(t,s)=>`font-size: ${s}px`)}function a({content:e,...t}){return n(o,{...t,class:r(t.class,t.className),dangerouslySetInnerHTML:{__html:i(e)}})}export{a};
