@@ -4,7 +4,7 @@
     {
       "name": "site-ton",
       "runtimeExecutable": "node",
-      "runtimeArgs": [".claude/serve.js", "8080"],
+      "runtimeArgs": ["scripts/serve.js", "8080"],
       "port": 8080
     }
   ]

@@ -1,0 +1,15 @@
+# Arquivos do sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Dependências e logs
+node_modules/
+*.log
+
+# Configuração local do Claude Code (o launch.json continua no Git)
+.claude/settings.local.json
+
+# Pastas criadas por ferramentas de deploy
+.netlify/
+.vercel/

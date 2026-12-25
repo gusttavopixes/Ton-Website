@@ -1,9 +1,9 @@
 // Servidor local do "Ton Site Teste", só para visualizar o site nesta máquina.
-// Uso, na pasta do site:  node .claude/serve.js [porta]   ->   http://localhost:8080/
-// Serve a pasta do site como ela está, sem alterar nada, e atende pedidos por trecho (Range), que os vídeos usam.
+// Uso, na pasta do projeto:  node scripts/serve.js [porta]   ->   http://localhost:8080/
+// Serve a pasta public/ (a mesma que vai ao ar) como ela está, sem alterar nada, e atende pedidos por trecho (Range), que os vídeos usam.
 'use strict';
 const http = require('http'), fs = require('fs'), path = require('path');
-const ROOT = path.resolve(__dirname, '..'), PORT = Number(process.argv[2] || process.env.PORT || 8080);
+const ROOT = path.resolve(__dirname, '..', 'public'), PORT = Number(process.argv[2] || process.env.PORT || 8080);
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.htm': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.map': 'application/json; charset=utf-8', '.txt': 'text/plain; charset=utf-8',
@@ -18,8 +18,8 @@ function handle(req, res) {
   try { rel = decodeURIComponent(new URL(req.url, 'http://localhost').pathname); } catch (e) { res.writeHead(400); return res.end(); }
   if (rel.endsWith('/')) rel += 'index.html';
   const file = path.join(ROOT, rel);
-  // Nada fora da pasta do site, nem a própria pasta .claude.
-  if (!file.startsWith(ROOT + path.sep) || file.startsWith(path.join(ROOT, '.claude') + path.sep)) { res.writeHead(403); return res.end(); }
+  // Nada fora da pasta public/.
+  if (!file.startsWith(ROOT + path.sep)) { res.writeHead(403); return res.end(); }
   fs.stat(file, (err, st) => {
     if (err || !st.isFile()) { res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); return res.end('Não encontrado'); }
     const size = st.size, head = { 'Content-Type': TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream', 'Accept-Ranges': 'bytes', 'Cache-Control': 'no-cache', 'Last-Modified': st.mtime.toUTCString() };
@@ -43,7 +43,7 @@ for (const host of ['127.0.0.1', '::1']) {
   const s = http.createServer(handle);
   s.on('error', e => {
     if (host === '::1') return; // máquina sem IPv6: segue só com 127.0.0.1
-    console.error(e.code === 'EADDRINUSE' ? `A porta ${PORT} já está em uso. Use outra, por exemplo: node .claude/serve.js 8081` : e.message);
+    console.error(e.code === 'EADDRINUSE' ? `A porta ${PORT} já está em uso. Use outra, por exemplo: node scripts/serve.js 8081` : e.message);
     process.exit(1);
   });
   s.listen(PORT, host, () => { if (++up === 1) console.log(`Site em http://localhost:${PORT}/  (Ctrl+C para parar)`); });

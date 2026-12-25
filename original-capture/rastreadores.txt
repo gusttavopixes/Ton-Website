@@ -1,0 +1,22 @@
+Arquivos dos rastreadores que saíram de public/assets/ em 25/12/2026, quando eles foram desativados.
+A página não pede mais nenhum deles. Cada caminho abaixo é relativo a public/ e a original-capture/.
+Para reativar os rastreadores: copie backups/index.backup-2026-12-25-antes-rastreadores.html para public/index.html
+e devolva cada arquivo para public/, no mesmo caminho.
+
+assets/api.ipify.org/index__qcf196756.js
+assets/bzrcdn.openai.com/sdk/oaiq.min.js
+assets/s.pinimg.com/ct/core.js
+assets/s.pinimg.com/ct/lib/main.616d7d37.js
+assets/s21-def.ap4r.com/kos/s101/nlav112572/pixel/checkPixel__q97c1c12f.js
+assets/s21-def.ap4r.com/kos/s101/nlav112572/pixel/core__q97c1c12f.js
+assets/s21-def.ap4r.com/kos/s101/nlav112572/pixel/events__q97c1c12f.js
+assets/stone-polls.pages.dev/widget.v1__q9027cc5a.js
+assets/www.datadoghq-browser-agent.com/us3/v6/datadog-rum.js
+assets/www.ton.com.br/mrtgtg/as/d/ccm/conversion/1004245178/index__q34a7e130.gif
+assets/www.ton.com.br/mrtgtg/as/d/ccm/conversion/1004245178/index__q71491216.gif
+assets/www.ton.com.br/mrtgtg/index__q1b33f8d9.js
+assets/www.ton.com.br/mrtgtg/mdkzSj0eWPITWqIgn9KPRm3SfcaNOiH-ms56CsFl2QYRje9l.js
+assets/www.ton.com.br/mrtgtg/mdkzSj0eWPITXKohm9iPSm_SY4OWf3-7291jWsg0ilMV2z3vZQ.js
+assets/www.ton.com.br/mrtgtg/mdkzSj0eWPITXKwmm96JT2ncbZ3TZDrlnpxwQ5g92wBA32sS72U.js
+assets/www.ton.com.br/mrtgtg/mdkzSj0eXeYTXK4nmN2PSmzDON3IZGS_idcqA5A2jAJH72U.js
+assets/www.ton.com.br/mrtgtg/mdkzSj0eXogIKKkp_L7hOw-9fcaNOiH-ms56CsFl2QYRje9l.js
