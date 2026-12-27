@@ -68,6 +68,19 @@ Ainda falam com servidores de fora: o aviso de cookies (Securiti), que registra 
 
 Para medir as visitas do seu site, use contas suas (por exemplo, o seu Google Analytics). Para voltar aos rastreadores da Ton, siga `original-capture/rastreadores.txt`.
 
+## Checkout do T3 Smart
+
+Desde 25/12/2026, o botão "Pedir T3 Smart", na seção "Escolha sua Maquininha", abre o seu checkout na mesma aba:
+
+https://ton.com.br/checkout/cart/?productId=TONMEGA_TIER_SMART_POS&referrer=E2F67FDF-8DE3-4535-A820-87A6AE34A7AC&userAnticipation=0&userTag=tonmega_tier&utm_medium=invite_share&utm_source=revendedor
+
+O endereço aparece em dois lugares do `public/index.html`, e os dois precisam ser idênticos:
+
+- no script da vitrine (`island-showcaseslider.js`, embutido em base64 no bloco `data-wd3-b="57"`), que desenha o botão do cartão T3 Smart (`refID` `T3_SMART`);
+- na lista `LINKS_LIBERADOS` do carregador, em texto puro no fim do arquivo. Ela traz os únicos links que o carregador deixa abrir.
+
+"Pedir T3", "Pedir T2" e "Pedir T1" continuam sem abrir nada.
+
 ## Cópias de segurança
 
 A pasta `backups/` guarda as versões anteriores do `index.html`. O nome de cada uma traz a data e a mudança que veio depois dela; `index.backup-2026-12-21.html` é a captura original. Para voltar a uma versão, copie o arquivo para `public/index.html`.
@@ -77,6 +90,7 @@ A pasta `backups/` guarda as versões anteriores do `index.html`. O nome de cada
 Pontos que dependem de decisão do responsável pelo site:
 
 - **Aviso de cookies**: continua sendo o da Ton (Securiti), e a escolha de cada visitante fica registrada na conta da Ton. Para ter um aviso próprio, ele precisa ser trocado.
-- **Links**: o carregador da captura bloqueia links que levam para fora da página. Botões que rolam até uma seção funcionam; os outros não abrem nada.
+- **Links**: o carregador da captura bloqueia links que levam para fora da página. Funcionam os botões que rolam até uma seção e o "Pedir T3 Smart", que abre o seu checkout; os outros não abrem nada.
+- **Checkout**: o link do "Pedir T3 Smart" é do plano Ton Mega (`TONMEGA_TIER_SMART_POS`). Já o preço do cartão (R$ 191,88 à vista ou 12x de R$ 15,99) vem do plano Ton Super Mega (`TONSUPERMEGA_TIER_SMART_POS`). Confira se o preço e as taxas do checkout são os que você quer divulgar.
 - **Marca e textos legais**: a página usa a marca, as imagens e os textos da Ton/Stone, e o texto legal da Stone foi retirado do rodapé.
 - **SEO**: o endereço canônico e o `og:url` apontam para a página da Ton (`https://www.ton.com.br/oferta-ton`).
