@@ -68,18 +68,31 @@ Ainda falam com servidores de fora: o aviso de cookies (Securiti), que registra 
 
 Para medir as visitas do seu site, use contas suas (por exemplo, o seu Google Analytics). Para voltar aos rastreadores da Ton, siga `original-capture/rastreadores.txt`.
 
-## Checkout do T3 Smart
+## Checkout do T3 Smart e do T3
 
-Desde 25/12/2026, o botão "Pedir T3 Smart", na seção "Escolha sua Maquininha", abre o seu checkout na mesma aba:
+Os botões "Pedir T3 Smart" e "Pedir T3", na seção "Escolha sua Maquininha", abrem o seu checkout na mesma aba.
+
+"Pedir T3 Smart", desde 25/12/2026:
 
 https://ton.com.br/checkout/cart/?productId=TONMEGA_TIER_SMART_POS&referrer=E2F67FDF-8DE3-4535-A820-87A6AE34A7AC&userAnticipation=0&userTag=tonmega_tier&utm_medium=invite_share&utm_source=revendedor
 
-O endereço aparece em dois lugares do `public/index.html`, e os dois precisam ser idênticos:
+"Pedir T3", desde 27/12/2026:
 
-- no script da vitrine (`island-showcaseslider.js`, embutido em base64 no bloco `data-wd3-b="57"`), que desenha o botão do cartão T3 Smart (`refID` `T3_SMART`);
+https://ton.com.br/checkout/cart/?productId=TONMEGA_TIER_S920&referrer=E2F67FDF-8DE3-4535-A820-87A6AE34A7AC&userAnticipation=0&userTag=tonmega_tier&utm_medium=invite_share&utm_source=revendedor
+
+Cada endereço aparece em dois lugares do `public/index.html`, e os dois precisam ser idênticos:
+
+- no script da vitrine (`island-showcaseslider.js`, embutido em base64 no bloco `data-wd3-b="57"`), que desenha os botões dos cartões T3 Smart (`refID` `T3_SMART`) e T3 (`refID` `T3`);
 - na lista `LINKS_LIBERADOS` do carregador, em texto puro no fim do arquivo. Ela traz os únicos links que o carregador deixa abrir.
 
-"Pedir T3", "Pedir T2" e "Pedir T1" continuam sem abrir nada.
+"Pedir T2" e "Pedir T1" continuam sem abrir nada.
+
+Desde 27/12/2026, os cartões do T3 Smart e do T3 mostram os mesmos preços dos seus checkouts, que já aplicam o cupom de 15% do seu link de revendedor:
+
+- T3 Smart: de R$ 671,43, 71% OFF, por R$ 163,10 à vista ou 12x de R$ 13,59;
+- T3: de R$ 391,92, 72% OFF, por R$ 91,80 à vista ou 12x de R$ 7,65.
+
+Os preços ficam nos dados das maquininhas, no estado do Fresh dentro do bloco `data-wd3-b="doc"` (campo `price.low` de cada cartão). A parcela o próprio cartão calcula: preço à vista dividido por 12. Se a Ton mudar o preço ou o cupom do seu link, troque o `price.low` desses cartões. O T2 e o T1 continuam com os preços da captura.
 
 ## Cópias de segurança
 
@@ -90,7 +103,7 @@ A pasta `backups/` guarda as versões anteriores do `index.html`. O nome de cada
 Pontos que dependem de decisão do responsável pelo site:
 
 - **Aviso de cookies**: continua sendo o da Ton (Securiti), e a escolha de cada visitante fica registrada na conta da Ton. Para ter um aviso próprio, ele precisa ser trocado.
-- **Links**: o carregador da captura bloqueia links que levam para fora da página. Funcionam os botões que rolam até uma seção e o "Pedir T3 Smart", que abre o seu checkout; os outros não abrem nada.
-- **Checkout**: o link do "Pedir T3 Smart" é do plano Ton Mega (`TONMEGA_TIER_SMART_POS`). Já o preço do cartão (R$ 191,88 à vista ou 12x de R$ 15,99) vem do plano Ton Super Mega (`TONSUPERMEGA_TIER_SMART_POS`). Confira se o preço e as taxas do checkout são os que você quer divulgar.
+- **Links**: o carregador da captura bloqueia links que levam para fora da página. Funcionam os botões que rolam até uma seção e os botões "Pedir T3 Smart" e "Pedir T3", que abrem o seu checkout; os outros não abrem nada.
+- **Checkout**: os preços dos cartões do T3 Smart e do T3 foram copiados dos seus checkouts em 27/12/2026, já com o cupom de 15% do seu link de revendedor. Se a Ton mudar o preço ou o cupom, atualize-os (veja "Checkout do T3 Smart e do T3"). Os links são do plano Ton Mega+; as taxas do resumo do checkout (Pix grátis, débito 0,57%, crédito à vista 0,57%, 12x 7,97%) são as mesmas do topo do site.
 - **Marca e textos legais**: a página usa a marca, as imagens e os textos da Ton/Stone, e o texto legal da Stone foi retirado do rodapé.
 - **SEO**: o endereço canônico e o `og:url` apontam para a página da Ton (`https://www.ton.com.br/oferta-ton`).
