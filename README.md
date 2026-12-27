@@ -68,9 +68,9 @@ Ainda falam com servidores de fora: o aviso de cookies (Securiti), que registra 
 
 Para medir as visitas do seu site, use contas suas (por exemplo, o seu Google Analytics). Para voltar aos rastreadores da Ton, siga `original-capture/rastreadores.txt`.
 
-## Checkout do T3 Smart, do T3 e do T2
+## Checkout do T3 Smart, do T3, do T2 e do T1
 
-Os botões "Pedir T3 Smart", "Pedir T3" e "Pedir T2", na seção "Escolha sua Maquininha", abrem o seu checkout na mesma aba.
+Os quatro botões da seção "Escolha sua Maquininha" ("Pedir T3 Smart", "Pedir T3", "Pedir T2" e "Pedir T1") abrem o seu checkout na mesma aba.
 
 "Pedir T3 Smart", desde 25/12/2026:
 
@@ -84,20 +84,26 @@ https://ton.com.br/checkout/cart/?productId=TONMEGA_TIER_S920&referrer=E2F67FDF-
 
 https://ton.com.br/checkout/cart/?productId=TONMEGA_TIER_D195&referrer=E2F67FDF-8DE3-4535-A820-87A6AE34A7AC&userAnticipation=0&userTag=tonmega_tier&utm_medium=invite_share&utm_source=revendedor
 
+"Pedir T1", desde 27/12/2026:
+
+https://ton.com.br/checkout/cart/?productId=TONMEGA_TIER_D150&referrer=E2F67FDF-8DE3-4535-A820-87A6AE34A7AC&userAnticipation=0&userTag=tonmega_tier&utm_medium=invite_share&utm_source=revendedor
+
 Cada endereço aparece em dois lugares do `public/index.html`, e os dois precisam ser idênticos:
 
-- no script da vitrine (`island-showcaseslider.js`, embutido em base64 no bloco `data-wd3-b="57"`), que desenha os botões dos cartões T3 Smart (`refID` `T3_SMART`), T3 (`refID` `T3`) e T2 (`refID` `T2`);
+- no script da vitrine (`island-showcaseslider.js`, embutido em base64 no bloco `data-wd3-b="57"`), que desenha os botões dos cartões T3 Smart (`refID` `T3_SMART`), T3 (`refID` `T3`), T2 (`refID` `T2`) e T1 (`refID` `T1`);
 - na lista `LINKS_LIBERADOS` do carregador, em texto puro no fim do arquivo. Ela traz os únicos links que o carregador deixa abrir.
 
-"Pedir T1" continua sem abrir nada.
+Os demais links que levam para fora da página, como as redes sociais do rodapé, continuam sem abrir nada.
 
-Desde 27/12/2026, os cartões do T3 Smart, do T3 e do T2 mostram os mesmos preços dos seus checkouts, que já aplicam o cupom de 15% do seu link de revendedor:
+Os preços dos quatro cartões são os mesmos dos seus checkouts, conferidos em 27/12/2026. Os checkouts do T3 Smart, do T3 e do T2 já aplicam o cupom de 15% do seu link de revendedor, e os cartões foram ajustados para esse valor:
 
 - T3 Smart: de R$ 671,43, 71% OFF, por R$ 163,10 à vista ou 12x de R$ 13,59;
 - T3: de R$ 391,92, 72% OFF, por R$ 91,80 à vista ou 12x de R$ 7,65;
 - T2: de R$ 151,29, 72% OFF, por R$ 36,01 à vista ou 12x de R$ 3,00.
 
-Os preços ficam nos dados das maquininhas, no estado do Fresh dentro do bloco `data-wd3-b="doc"` (campo `price.low` de cada cartão). A parcela o próprio cartão calcula: preço à vista dividido por 12. Se a Ton mudar o preço ou o cupom do seu link, troque o `price.low` desses cartões. O T1 continua com o preço da captura.
+O checkout do T1 não aplica cupom. Ele mostra de R$ 56,57, 70% OFF, por R$ 16,80 à vista ou 12x de R$ 1,40, os mesmos valores que o cartão já mostrava; por isso o preço do T1 não mudou.
+
+Os preços ficam nos dados das maquininhas, no estado do Fresh dentro do bloco `data-wd3-b="doc"` (campo `price.low` de cada cartão). A parcela o próprio cartão calcula: preço à vista dividido por 12. Se a Ton mudar o preço ou o cupom do seu link, troque o `price.low` do cartão.
 
 ## Cópias de segurança
 
@@ -108,7 +114,7 @@ A pasta `backups/` guarda as versões anteriores do `index.html`. O nome de cada
 Pontos que dependem de decisão do responsável pelo site:
 
 - **Aviso de cookies**: continua sendo o da Ton (Securiti), e a escolha de cada visitante fica registrada na conta da Ton. Para ter um aviso próprio, ele precisa ser trocado.
-- **Links**: o carregador da captura bloqueia links que levam para fora da página. Funcionam os botões que rolam até uma seção e os botões "Pedir T3 Smart", "Pedir T3" e "Pedir T2", que abrem o seu checkout; os outros não abrem nada.
-- **Checkout**: os preços dos cartões do T3 Smart, do T3 e do T2 foram copiados dos seus checkouts em 27/12/2026, já com o cupom de 15% do seu link de revendedor. Se a Ton mudar o preço ou o cupom, atualize-os (veja "Checkout do T3 Smart, do T3 e do T2"). Os links são do plano Ton Mega+; as taxas do resumo do checkout (Pix grátis, débito 0,57%, crédito à vista 0,57%, 12x 7,97%) são as mesmas do topo do site.
+- **Links**: o carregador da captura bloqueia links que levam para fora da página. Funcionam os botões que rolam até uma seção e os quatro botões "Pedir", que abrem o seu checkout; os outros não abrem nada.
+- **Checkout**: os preços dos quatro cartões foram conferidos com os seus checkouts em 27/12/2026: os do T3 Smart, do T3 e do T2 já com o cupom de 15% do seu link de revendedor; o do T1, que não tem cupom, já era igual. Se a Ton mudar o preço ou o cupom, atualize-os (veja "Checkout do T3 Smart, do T3, do T2 e do T1"). Os links são do plano Ton Mega+; as taxas do resumo do checkout (Pix grátis, débito 0,57%, crédito à vista 0,57%, 12x 7,97%) são as mesmas do topo do site.
 - **Marca e textos legais**: a página usa a marca, as imagens e os textos da Ton/Stone, e o texto legal da Stone foi retirado do rodapé.
 - **SEO**: o endereço canônico e o `og:url` apontam para a página da Ton (`https://www.ton.com.br/oferta-ton`).
