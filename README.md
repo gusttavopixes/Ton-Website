@@ -105,6 +105,43 @@ O checkout do T1 não aplica cupom. Ele mostra de R$ 56,57, 70% OFF, por R$ 16,8
 
 Os preços ficam nos dados das maquininhas, no estado do Fresh dentro do bloco `data-wd3-b="doc"` (campo `price.low` de cada cartão). A parcela o próprio cartão calcula: preço à vista dividido por 12. Se a Ton mudar o preço ou o cupom do seu link, troque o `price.low` do cartão.
 
+## Barra de navegação
+
+Desde 27/12/2026 o topo da página tem uma barra nova, branca e fixa no topo. Ela tem o selo verde com o logo "ton" seguido de "Consultoria", os links das seções e os botões "Fale conosco" e "Pedir Agora". Cada link rola a página suavemente e para com a seção logo abaixo da barra:
+
+| Link | Vai para | Alvo |
+| --- | --- | --- |
+| selo "ton Consultoria" | topo da página | `#` |
+| Maquininhas | "Escolha sua Maquininha" | `#maquininhas` |
+| Taxas | "Depois, as taxas variam conforme suas vendas mensais" | `#tiers` |
+| Simulação | "Simule as taxas das suas vendas" | `#2026916342-0` |
+| Benefícios | "Muito além de uma maquininha de cartão" | `#1143347143-0` |
+| Dúvidas | "Ficou com alguma dúvida?" | `#faq` |
+| Fale conosco | por enquanto, "Ficou com alguma dúvida?" | `#faq` |
+| Pedir Agora | "Escolha sua Maquininha" | `#maquininhas` |
+
+Como ela se comporta:
+
+- o link da seção que está na tela fica marcado com um traço verde;
+- abaixo de 1180 px de largura (tablet), as seções vão para o menu (≡);
+- abaixo de 768 px (celular), o "Fale conosco" vira o ícone verde e o "Pedir Agora" vai para dentro do menu;
+- quando o aviso de cookies está no topo (celular e tablet), a barra fica logo abaixo dele e sobe quando ele some;
+- os botões que já rolavam até "Escolha sua Maquininha" ("Peça já sua maquininha" e os outros) agora param logo abaixo da barra.
+
+Onde ela está, dentro do bloco `data-wd3-b="doc"` do `public/index.html`:
+
+- o estilo, num `<style>` no `<head>` (todas as classes começam com `cn-`);
+- a barra, no `<header class="cn-topo">` da seção do cabeçalho (`3217290552-0`), no lugar do cabeçalho antigo;
+- o script, num `<script>` no fim do `<body>`.
+
+Simulação e Benefícios usam os ids que as seções já tinham. O Fresh, que monta a página, redesenha partes dela logo depois de carregar e apagaria um id novo dentro da seção Benefícios. Esse redesenho também passa uma vez pelo cabeçalho: por isso o script da barra guarda o estado dela (posição abaixo do aviso, menu aberto, link marcado) e o reaplica na hora se ele for apagado.
+
+Para o "Fale conosco" abrir o seu WhatsApp:
+
+1. troque o `href="#faq"` dos dois links com a classe `cn-fale` (um na barra e outro no menu) pelo endereço `https://wa.me/55` seguido do DDD e do número, só com dígitos;
+2. acrescente `target="_blank" rel="noopener"` nesses dois links;
+3. ponha o mesmo endereço na lista `LINKS_LIBERADOS` do carregador, senão ele bloqueia o link.
+
 ## Cópias de segurança
 
 A pasta `backups/` guarda as versões anteriores do `index.html`. O nome de cada uma traz a data e a mudança que veio depois dela; `index.backup-2026-12-21.html` é a captura original. Para voltar a uma versão, copie o arquivo para `public/index.html`.
@@ -114,7 +151,8 @@ A pasta `backups/` guarda as versões anteriores do `index.html`. O nome de cada
 Pontos que dependem de decisão do responsável pelo site:
 
 - **Aviso de cookies**: continua sendo o da Ton (Securiti), e a escolha de cada visitante fica registrada na conta da Ton. Para ter um aviso próprio, ele precisa ser trocado.
-- **Links**: o carregador da captura bloqueia links que levam para fora da página. Funcionam os botões que rolam até uma seção e os quatro botões "Pedir", que abrem o seu checkout; os outros não abrem nada.
+- **Links**: o carregador da captura bloqueia links que levam para fora da página. Funcionam os botões que rolam até uma seção (inclusive os da barra do topo) e os quatro botões "Pedir", que abrem o seu checkout; os outros não abrem nada.
+- **Fale conosco**: por enquanto leva à seção "Ficou com alguma dúvida?". Para abrir o seu WhatsApp, veja "Barra de navegação".
 - **Checkout**: os preços dos quatro cartões foram conferidos com os seus checkouts em 27/12/2026: os do T3 Smart, do T3 e do T2 já com o cupom de 15% do seu link de revendedor; o do T1, que não tem cupom, já era igual. Se a Ton mudar o preço ou o cupom, atualize-os (veja "Checkout do T3 Smart, do T3, do T2 e do T1"). Os links são do plano Ton Mega+; as taxas do resumo do checkout (Pix grátis, débito 0,57%, crédito à vista 0,57%, 12x 7,97%) são as mesmas do topo do site.
 - **Marca e textos legais**: a página usa a marca, as imagens e os textos da Ton/Stone, e o texto legal da Stone foi retirado do rodapé.
 - **SEO**: o endereço canônico e o `og:url` apontam para a página da Ton (`https://www.ton.com.br/oferta-ton`).
